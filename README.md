@@ -1,6 +1,15 @@
-This is the core module for the [Eyelash Corne](https://github.com/a741725193/zmk-new_corne) keyboard.
+This is the core module for the [AliExpress/Eyelash Corne](https://github.com/a741725193/zmk-new_corne) keyboard.
+It turns it into a [ZMK module](https://zmk.dev/docs/features/modules) and
+follows recommendations from the ZMK project:
+> A common ZMK setup thus consists of the following separate components, commonly housed in their respective Git repositories:
+> - A single ZMK config maintained by the user, containing the .conf and .keymap files for one or multiple keyboards. This is also where files from ZMK or modules should be overridden/modified, if there is a need.
+> - Any number of ZMK modules, maintained by the module's owner. Some modules may contain multiple keyboards or functionalities. If all of your keyboards and functionalities are internal to ZMK's tree, then no modules are necessary.
+> - The ZMK firmware itself, maintained by its contributors.
 
-Users really should not use this directly, but instead use it as an [external module](https://zmk.dev/docs/features/modules#building-with-modules) in a repository with a `config` directory defining the keyboard config and a user keymap.
+This git repository only contains the code for the Eyelash Corne shield (read "keyboard" if you are unfamiliar with ZMK terminology).
+It’s meant to be used in combination with a separate "config" repository which will contain your own keymap definitions.
+
+Its `main` branch has the necessary changes to make it build with ZMK `main` branch.
 
 # 睫毛外设 (Eyelash Peripherals) Corne ZMK Repository
 
